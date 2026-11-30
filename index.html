@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f6f5c">
+<title>浦东买房小区全览 · 前滩+世纪公园通勤</title>
+<style>
+:root{--ink:#1a1a1a;--muted:#6b7280;--line:#e5e7eb;--bg:#f6f7f9;--card:#fff;--acc:#0f6f5c;--acc2:#b45309;--soft:#e8f1ee}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;font-size:15px;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:12px 12px 96px}
+header.top{background:linear-gradient(135deg,#0f6f5c,#0b3d33);color:#fff;border-radius:16px;padding:20px 18px 16px;margin-bottom:16px}
+header.top h1{margin:0 0 4px;font-size:21px;line-height:1.4}
+header.top .sub{margin:0 0 4px;opacity:.96;font-size:13px}
+header.top .sub2{margin:0 0 12px;opacity:.82;font-size:12px}
+nav.toc{display:flex;gap:8px;flex-wrap:wrap}
+nav.toc a{color:#fff;text-decoration:none;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);padding:5px 11px;border-radius:999px;font-size:12.5px}
+section.set{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 14px;margin-bottom:16px;scroll-margin-top:14px}
+h2.set-title{margin:0 0 6px;font-size:17px;line-height:1.45}
+.cond{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 2px}
+.cond span{font-size:12.5px;background:var(--soft);color:var(--acc);border-radius:999px;padding:3px 10px}
+.concl{border-left:3px solid var(--acc);background:#f0f7f4;border-radius:8px;padding:10px 12px;margin:8px 0;font-size:14px}
+.concl b{color:var(--acc)}
+.searchbar{position:sticky;top:8px;z-index:50;background:var(--bg);padding:4px 0 10px}
+#qsearch{width:100%;padding:11px 14px;font-size:15px;border:1px solid var(--line);border-radius:12px;background:#fff;outline:none;-webkit-appearance:none}
+#qsearch:focus{border-color:var(--acc)}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.fchip{font-size:12.5px;padding:4px 11px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer}
+.fchip.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.head{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:16px;scroll-margin-top:14px}
+.head .bn{font-size:16px;font-weight:700;color:var(--acc);margin:0 0 2px}
+.head .bm{font-size:12.5px;color:var(--muted);margin:0 0 8px}
+.head .bt{font-size:13px;color:var(--acc2);margin:0 0 10px}
+.head .bt b{font-weight:600}
+.card{border-top:1px solid var(--line);padding:11px 0}
+.card:first-of-type{border-top:none}
+.card.hidden{display:none}
+.card .ct{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap;margin-bottom:2px}
+.card .cn{font-size:15px;font-weight:700}
+.card .tag{font-size:11.5px;color:var(--acc);background:var(--soft);border-radius:5px;padding:1px 7px;white-space:nowrap}
+.card .cr{font-size:12.5px;color:var(--muted);margin:2px 0}
+.card .cr b{color:var(--ink);font-weight:600}
+.card .pr{font-size:13.5px;margin:3px 0}
+.card .pr b{color:var(--acc2);font-weight:700}
+.card .nm{font-size:12.5px;color:#444}
+.card .nm b{color:var(--acc)}
+.note{font-size:12px;color:var(--muted);margin:10px 0 0;padding-top:10px;border-top:1px dashed var(--line)}
+.empty{padding:30px 10px;text-align:center;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>浦东买房小区全览</h1>
+    <p class="sub">前滩(陆悦汇) + 世纪公园(杨高南路99弄) 双通勤 · 800 万内 · 2 房</p>
+    <p class="sub2">更新：2026-11-30 · 数据来自公开渠道，仅供参考，一房一价以实际为准</p>
+    <nav class="toc" id="toc"></nav>
+  </header>
+
+  <section class="set" id="cond">
+    <h2 class="set-title">筛选条件</h2>
+    <div class="cond">
+      <span>地铁为主</span><span>到科技馆 ≤40分钟（优先）</span><span>到前滩 ≤60分钟</span>
+      <span>2人 · 2房</span><span>800万硬顶</span><span>学区不重要</span>
+      <span>新房 &gt; 次新 &gt; 2000年后商品房</span>
+    </div>
+    <div class="concl"><b>结论：</b>科技馆越近越贵/越老。要「科技馆最近 + 品质物业」看花木/塘桥的商品房；要「次新 + 科技馆近」看张江；要「新房」看御桥；要「通勤最均衡」看塘桥。商品房放宽到 2000 年后（房龄 ≤26 年），需挑物业好的。</div>
+  </section>
+
+  <div class="searchbar">
+    <input id="qsearch" type="search" placeholder="搜小区 / 板块 / 地铁 / 物业…">
+    <div class="filters" id="filters"></div>
+  </div>
+
+  <div id="list"></div>
+
+  <p class="note">通勤时间为估算（含换乘），实际以高德/地铁官方为准。次新≈2010年后；商品房=2000年后建、物业口碑好。萃宸璟庭为新安置房暂无二手成交。价格多为挂牌价或近期成交，非最终成交价。</p>
+</div>
+
+<script>
+var CATS=["全部","新房","次新","维护好商品房","商品房"];
+var BLOCKS=[
+{id:"zhangjiang",name:"张江",metro:"2号线（广兰路）",tech:"科技馆 ~10分钟",qt:"前滩 ~30分钟",bn:"科技馆最近的次新板块",items:[
+{c:"日月光水岸花园",t:"次新",a:"2010-11",m:"次新电梯",p2:"87㎡ 650-680万",p3:"",s:"广兰路站462米",n:"科技馆2号线直达10分钟，800万买次新2房，通勤最优的次新解"},
+{c:"张江汤臣豪园/城市经典(参考)",t:"次新",a:"2010后",m:"次新",p2:"需逐个核",p3:"",s:"广兰路/金科路",n:"张江次新2房集中区，需实地核价核站距"}
+]},
+{id:"yuqiao",name:"御桥",metro:"11/18号线",tech:"科技馆 ~20分钟",qt:"前滩 ~10分钟",bn:"唯一有新房 + 前滩近",items:[
+{c:"御桥博翠",t:"新房",a:"新房",m:"新盘·精装",p2:"83㎡ 约550万",p3:"",s:"御桥站(11/18号线)",n:"御桥核心地铁盘，均价约6.6万，2房总价在预算内"},
+{c:"港城中环汇·云启",t:"新房",a:"新房",m:"新盘·准现房",p2:"79-83㎡ 515-540万",p3:"99㎡ 640万起",s:"罗山路954米·御桥1.55公里",n:"御桥/康桥交界，均价约6.5万，99㎡小三房640万起"},
+{c:"万科金色城市",t:"次新",a:"2010",m:"次新",p2:"2房可谈",p3:"89㎡三房 685-710万",s:"御水路150弄",n:"地杰学区，89㎡小三房是流动性标杆，2房总价更低"},
+{c:"万科海上传奇",t:"次新",a:"2013-19",m:"次新·品质",p2:"86㎡ 约788万",p3:"",s:"御桥站约300米",n:"品质次新，8-9万/㎡，御桥站超近"},
+{c:"仁和都市花园",t:"次新",a:"2014-16",m:"次新",p2:"83㎡ 约630万",p3:"120㎡ 约932万",s:"御桥站610米",n:"御山学区，2房83㎡630万是上车门槛"},
+{c:"地杰E欧泊时光",t:"商品房",a:"2006",m:"商品房",p2:"99㎡ 约592万",p3:"",s:"御桥路2066弄",n:"地杰学区，总价最低，房龄近20年"},
+{c:"萃宸璟庭",t:"商品房",a:"2024底竣工",m:"安置房",p2:"暂无二手成交",p3:"",s:"御桥·莲安东路",n:"2024年底竣工新安置房，暂只跟踪挂牌"}
+]},
+{id:"tangqiao",name:"塘桥",metro:"4/6号线",tech:"科技馆 ~12分钟",qt:"前滩 ~12分钟",bn:"通勤最均衡 + 内环",items:[
+{c:"澳丽花苑",t:"维护好商品房",a:"2001-03",m:"高力国际物业",p2:"90-100㎡ 800-930万",p3:"",s:"塘桥站(4/6号线)",n:"内环+塘桥站，高力国际物业在管，外立面保持好，压800万预算线"},
+{c:"新都花园",t:"商品房",a:"2005",m:"商品房",p2:"96㎡ 约854万",p3:"",s:"蓝村路31弄",n:"2005年商品房，总价略超800万"},
+{c:"环龙路社区(家化滨江苑/浦江映象/怡东花园等)",t:"商品房",a:"2000后",m:"商品房",p2:"需逐个核",p3:"",s:"浦建路南·环龙路",n:"塘桥东南角2000年后商品房集中区，绿化好，需逐个核价"}
+]},
+{id:"huamu",name:"花木/世纪公园",metro:"2号线",tech:"科技馆 ~5分钟",qt:"前滩 ~25分钟",bn:"科技馆最近",items:[
+{c:"锦绣天第花园",t:"维护好商品房",a:"2001-04",m:"金地物业",p2:"100㎡ 约826万",p3:"",s:"世纪公园站",n:"金地物业、获「人居经典」金奖，世纪公园旁，科技馆走路约5分钟，略超预算"},
+{c:"梅花苑",t:"商品房",a:"2006",m:"商品房",p2:"98㎡ 约660万",p3:"",s:"世纪公园站909米",n:"2006年商品房2房660万，科技馆超近，维护情况需现场看"},
+{c:"樱花路309弄",t:"商品房",a:"2006",m:"商品房",p2:"78㎡ 约750万",p3:"",s:"世纪公园站363米",n:"2006年商品房2房，离站极近"},
+{c:"万邦都市花园",t:"维护好商品房",a:"2000-04",m:"万科物业",p2:"75-98㎡ 630-800万",p3:"",s:"龙阳路站约400米",n:"万科物业在管，2房75㎡630万/89㎡799万，龙阳路2/7/16/18号线枢纽"},
+{c:"六街坊小区",t:"商品房",a:"2000",m:"商品房",p2:"84㎡ 约598万",p3:"",s:"世纪公园站381米",n:"2000年建(26年，边界)，2房84㎡598万，离站极近"}
+]},
+{id:"beicai",name:"北蔡",metro:"13/18号线",tech:"科技馆 ~18分钟",qt:"前滩 ~30分钟",bn:"次新最便宜",items:[
+{c:"鹏裕苑",t:"次新",a:"2013",m:"次新电梯",p2:"80㎡ 440-515万",p3:"",s:"莲溪路站468米",n:"2013次新2房440-515万，预算花得最省"},
+{c:"大华锦绣华城十五街区",t:"次新",a:"2013-15",m:"次新",p2:"77㎡ 599-618万",p3:"103㎡ 835-940万",s:"华鹏路站134米",n:"次新2房599万起，离站极近"}
+]},
+{id:"sanlin",name:"三林/前滩南",metro:"8/6/11号线",tech:"科技馆 ~28分钟",qt:"前滩 ~5分钟",bn:"前滩最近",items:[
+{c:"前滩·东方湾",t:"新房",a:"新房",m:"新盘",p2:"103㎡ 711万起",p3:"",s:"8号线·6站前滩TOD",n:"前滩南新房，8.38万/㎡，103㎡三房711万起，注意积分门槛"},
+{c:"保利林语溪",t:"次新",a:"2011",m:"次新",p2:"89㎡ 528-680万",p3:"",s:"秀沿西路68弄",n:"2011次新，前滩近，2房总价低"},
+{c:"中海御景熙岸",t:"次新",a:"2011",m:"次新",p2:"88㎡ 450-620万",p3:"",s:"秀沿西路258弄",n:"2011次新3房88㎡450万起，前滩5分钟"},
+{c:"浦发御园",t:"次新",a:"2013",m:"次新",p2:"86㎡ 约772万",p3:"",s:"浦三路站622米",n:"2013次新，三林核心"}
+]},
+{id:"yangjing",name:"洋泾",metro:"2号线",tech:"科技馆 ~8分钟",qt:"前滩 ~25分钟",bn:"内环 + 科技馆近",items:[
+{c:"罗山怡景苑/张杨花苑/华阳苑等",t:"商品房",a:"2000-10",m:"商品房",p2:"100㎡ 约700万",p3:"",s:"东昌路/世纪大道",n:"内环商品房100㎡2房700多万，进才北学区(可不用)，科技馆2-3站"}
+]}
+];
+
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+
+var state={cat:"全部",q:""};
+function render(){
+  var list=document.getElementById("list");list.innerHTML="";
+  var html="";
+  BLOCKS.forEach(function(b){
+    var items=b.items.filter(function(it){
+      var okCat=state.cat==="全部"||it.t===state.cat;
+      var q=state.q.trim();
+      var hay=(b.name+" "+b.metro+" "+it.c+" "+it.t+" "+it.m+" "+it.s+" "+it.n).toLowerCase();
+      var okQ=!q||hay.indexOf(q.toLowerCase())>=0;
+      return okCat&&okQ;
+    });
+    if(!items.length)return;
+    html+='<section class="head" id="'+b.id+'"><p class="bn">'+esc(b.name)+' <span style="font-weight:400;font-size:12.5px;color:var(--muted)">'+esc(b.metro)+'</span></p>'+
+      '<p class="bm">'+esc(b.bn)+'</p>'+
+      '<p class="bt">到科技馆 <b>'+esc(b.tech)+'</b> · 到前滩 <b>'+esc(b.qt)+'</b></p>';
+    items.forEach(function(it){
+      html+='<div class="card"><div class="ct"><span class="cn">'+esc(it.c)+'</span><span class="tag">'+esc(it.t)+'</span></div>'+
+        '<div class="cr">房龄 <b>'+esc(it.a)+'</b> · 物业 <b>'+esc(it.m)+'</b> · 地铁 <b>'+esc(it.s)+'</b></div>'+
+        '<div class="pr">2房 <b>'+esc(it.p2)+'</b>'+(it.p3?' · 3房 <b>'+esc(it.p3)+'</b>':'')+'</div>'+
+        '<div class="nm"><b>注：</b>'+esc(it.n)+'</div></div>';
+    });
+    html+='</section>';
+  });
+  list.innerHTML=html||'<div class="empty">没有匹配的小区</div>';
+}
+
+function renderToc(){
+  document.getElementById("toc").innerHTML=BLOCKS.map(function(b){return '<a href="#'+b.id+'">'+esc(b.name)+'</a>'}).join("");
+}
+function renderFilters(){
+  var f=document.getElementById("filters");
+  f.innerHTML=CATS.map(function(c){return '<span class="fchip'+(state.cat===c?" on":"")+'" data-c="'+c+'">'+c+'</span>'}).join("");
+  f.querySelectorAll(".fchip").forEach(function(ch){
+    ch.addEventListener("click",function(){state.cat=ch.getAttribute("data-c");renderFilters();render()});
+  });
+}
+document.getElementById("qsearch").addEventListener("input",function(e){state.q=e.target.value;render()});
+
+renderToc();renderFilters();render();
+</script>
+</body>
+</html>
